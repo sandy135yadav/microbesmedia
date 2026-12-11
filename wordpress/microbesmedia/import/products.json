@@ -1,0 +1,460 @@
+[
+ {
+  "code": "M100",
+  "slug": "m100-cled-agar",
+  "group": "Agar plates",
+  "title": "CLED Agar",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/08/M100_CLED-Agar.pdf",
+  "desc_html": "<p>This general purpose medium has been recommended for bacteriological urine analysis. Current formulation is a modification of the original one reported by Sandys, that achieves an excellent colony differentiation without inhibitors. This fact, and also the careful selection of nutritive components, makes this medium a substrate able to support growth of most urinary pathogenic bacteria.</p><p>Presence of lactose as a fermentable sugar allows classic differentiation and, at the same time, lack of electrolytes suppresses swarming waves on the members of the Proteus species and sometimes growth of Shigella spp. also.</p>"
+ },
+ {
+  "code": "M200",
+  "slug": "m200-columbia-sheep-blood-agar",
+  "group": "Agar plates",
+  "title": "Columbia Sheep Blood Agar",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/08/M200_Columbia-Sheep-Blood-Agar.pdf",
+  "desc_html": "<p>Columbia Blood Agar Base was devised by Ellner et al. This medium contains special peptone which supports rapid and luxuriant growth of fastidious and non-fastidious organisms. Also, this medium promotes typical colonial morphology, better pigment production and more sharply defined haemolytic reactions. Corn starch serves as an energy source and also neutralizes toxic metabolites. Sheep blood permits the detection of haemolysis and also provides heme (X factor) which is required for the growth of many bacteria.</p>"
+ },
+ {
+  "code": "M300",
+  "slug": "m300-chocolate-agar",
+  "group": "Agar plates",
+  "title": "Chocolate Agar",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/08/M300_Chocolate-Agar.pdf",
+  "desc_html": "<p>Chocolate Agar Base, with the addition of supplements, gives excellent growth of the gonococcus and Haemophilus species without overgrowth by contaminating organisms. Chocolate Agar Base with addition of supplement not only supports the growth of the gonococcus in pure culture but also permits its development from the mixed flora encountered in chronic gonococcal infections.</p>"
+ },
+ {
+  "code": "M400",
+  "slug": "m400-cna-agar-with-sheep-blood",
+  "group": "Agar plates",
+  "title": "CNA Agar with Sheep Blood",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/08/M400_CNA-Agar-with-Sheep-Blood.pdf",
+  "desc_html": "<p>CNA Agar is a nutritionally rich formula containing sheep blood, which provides more nutrients and capability of displaying haemolytic reactions. Columbia Blood Agar Base is utilized as a base for preparation of media containing blood and in selective media preparations where various combinations of antimicrobial agents are used as additives. Ellner et al formulated the medium and found that the combination of peptones used gave more rapid and abundant growth of Streptococci, Staphylococci, Neisseria and Haemophilus with better-defined haemolytic reactions. Columbia C.N.A. Agar Base is prepared with the same formula as Columbia Agar Base with the addition of 10 mg/litre of colistin and 15 mg/litre of nalidixic acid to inhibit the growth of gram-negative bacteria and to support the growth of Staphylococci, haemolytic Streptococci and Enterococci when supplemented with blood.</p>"
+ },
+ {
+  "code": "M500",
+  "slug": "m500-macconkey-agar",
+  "group": "Agar plates",
+  "title": "MacConkey Agar w/o CV,NaCl, w/ Sodium Taurocholate",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/08/M500_MacConkey-Agar.pdf",
+  "desc_html": "<p>MacConkey Agar is the earliest selective and differential medium for cultivation of enteric microorganisms from a variety of clinical and non clinical specimens.</p><p>Original medium contains protein, bile salts, sodium chloride and two dyes. The selective action of this medium is attributed to bile salts, which are inhibitory to most species of gram-positive bacteria. MacConkey Agar w/o CV, NaCl and w/0.5% Sodium taurocholate is a modification of the original formulation with the exclusion of crystal violet and inclusion of sodium taurocholate instead of bile salts. Gram-negative bacteria usually grow well on the medium and are differentiated by their ability to ferment lactose. Lactose fermenting strains grow as red or pink and may be surrounded by a zone of acid precipitated bile. The red colour is due to production of acid from lactose, absorption of neutral red and a subsequent colour change of the dye when the pH of medium falls below 6.8. Lactose non fermenting strains, such as Shigella and Salmonella are colourless and transparent and typically do not alter appearance of the medium.</p>"
+ },
+ {
+  "code": "M550",
+  "slug": "m550-macconkey-agar-with-cv",
+  "group": "Agar plates",
+  "title": "MacConkey Agar w/Bile salts,CV and NaCl",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/08/M550_MacConkey-Agar-with-CVBS-and-Nacl.pdf",
+  "desc_html": "<p>MacConkey Agar is the earliest selective and differential medium for cultivation of coliform organisms Gelatin peptone and Casein and Meat Peptone provide the essential nutrients, vitamins and nitrogenous factors required for growth of microorganisms. Lactose monohydrate is the fermentable source of carbohydrate. The selective action of this medium is attributed to crystal violet and bile salts, which are inhibitory to most species of gram-positive bacteria. Sodium chloride maintains the osmotic balance in the medium. Gram-negative bacteria usually grow well on the medium and are differentiated by their ability to ferment lactose. Lactose fermenting strains grow as red or pink and may be surrounded by a zone of acid precipitated bile. The red colour is due to production of acid from lactose, absorption of neutral red and a subsequent colour change of the dye when the pH of medium falls below 6.8. Lactose non-fermenting strains, such as Shigella and Salmonella are colourless and transparent and typically do not alter appearance of the medium.</p>"
+ },
+ {
+  "code": "M600",
+  "slug": "m600-nutrient-agar",
+  "group": "Agar plates",
+  "title": "Nutrient Agar",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/08/M600_Nutrient-Agar.pdf",
+  "desc_html": "<p>Nutrient media are basic culture media used for maintaining microorganisms, cultivating fastidious organisms by enriching with serum or blood and are also used for purity checking prior to biochemical or serological testing. Nutrient Agar is ideal for demonstration and teaching purposes where a more prolonged survival of cultures at ambient temperature is often required without risk of overgrowth that can occur with more nutritious substrate.</p><p>Peptone and yeast extract provide the necessary nitrogen compounds, carbon, vitamins and also some trace ingredients necessary for the growth of bacteria. Sodium chloride maintains the osmotic equilibrium of the medium.</p>"
+ },
+ {
+  "code": "M700",
+  "slug": "m700-mueller-hinton-agar",
+  "group": "Agar plates",
+  "title": "Mueller Hinton Agar",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/08/M700_Mueller-Hinton-Agar.pdf",
+  "desc_html": "<p>The Mueller Hinton formulation was originally developed as a simple, transparent agar medium for the cultivation of pathogenic Neisseria species. Other media were subsequently developed that replaced the use of Mueller Hinton Agar for the cultivation of pathogenic Neisseria species, but it became widely used in the determination of sulfonamide resistance of gonococci and other organisms. Mueller Hinton Agar is now used as a test medium for antimicrobial susceptibility testing.</p><p>Mueller Hinton Agar is recommended for the diffusion of antimicrobial agents impregnated on paper disc through an agar gel as described in CLSI Approved Standard. Mueller Hinton Agar has been selected by the CLSI for several reasons:</p><ol><li>It demonstrates good batch-to-batch reproducibility for susceptible testing.</li><li>It is low in sulfonamide, trimethoprim and tetracycline inhibitors.</li><li>It supports the growth of most non-fastidious bacterial pathogens.</li><li>Many data and much experience regarding its performance have been recorded.</li></ol>"
+ },
+ {
+  "code": "M800",
+  "slug": "m800-sabouraud-dextrose-agar-plate",
+  "group": "Agar plates",
+  "title": "Sabouraud Dextrose Agar Plate",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/08/M800_Sabouraud-Dextrose-Agar-Plate.pdf",
+  "desc_html": "<p>Fungi can be grouped simply on the basis of morphology as either yeasts or moulds. Fungal diseases that occur on the skin, hair and mucous membrane are called superficial mycoses, and the organism that cause them, the dermatophytes. Where fungi are to be isolated, it is good practice to use a medium that favors their growth but is not optimal for the growth of bacteria. Sabouraud Dextrose Agar is Carliers modification of the formulation described by Sabouraud for the cultivation of fungi (yeasts, moulds),and aciduric microorganisms. Peptone and Tryptone provides carbonaceous, nitrogenous compounds, long chain amino acids, vitamins and other essential growth nutrients.</p><p>Dextrose (Glucose) provides an energy source. High dextrose concentration and low pH favors fungal growth and inhibits contaminating bacteria from clinical specimens.</p>"
+ },
+ {
+  "code": "M810",
+  "slug": "m810-sabouraud-dextrose-agar-slant",
+  "group": "Agar plates",
+  "title": "Sabouraud Dextrose Agar Slant",
+  "pack": "10/20 slants/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/08/M810_Sabouraud-Dextrose-Agar-Slant.pdf",
+  "desc_html": "<p>Fungi can be grouped simply on the basis of morphology as either yeasts or moulds. Fungal diseases that occur on the skin, hair and mucous membrane are called superficial mycoses, and the organism that cause them, the dermatophytes. Where fungi are to be isolated, it is good practice to use a medium that favors their growth but is not optimal for the growth of bacteria. Sabouraud Dextrose Agar is Carliers modification of the formulation described by Sabouraud for the cultivation of fungi (yeasts, moulds),and aciduric microorganisms. Peptone and Tryptone provides carbonaceous, nitrogenous compounds, long chain amino acids, vitamins and other essential growth nutrients.</p><p>Dextrose (Glucose) provides an energy source. High dextrose concentration and low pH favors fungal growth and inhibits contaminating bacteria from clinical specimens.</p>"
+ },
+ {
+  "code": "M820",
+  "slug": "m820-sabouraud-dextrose-agar-w-chl-plate",
+  "group": "Agar plates",
+  "title": "Sabouraud Dextrose Agar with Chloramphenicol (Plate)",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/08/M820_Sabouraud-Dextrose-Agar-W_Chl-Plate.pdf",
+  "desc_html": "<p>Sabouraud Dextrose Chloramphenicol Agar recommended for cultivation of yeasts and moulds.</p><p>This medium was described originally by Sabouraud for the cultivation of fungi, particularly useful for the fungi associated with skin infections. The medium is often used with antibiotics such as Chloramphenicol for the isolation of pathogenic fungi from materials containing large numbers of fungi or bacteria.</p>"
+ },
+ {
+  "code": "M830",
+  "slug": "m830-sabouraud-dextrose-agar-w-chl-slant",
+  "group": "Agar plates",
+  "title": "Sabouraud Dextrose Agar with Chloramphenicol (Slant)",
+  "pack": "10/20 slants/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/08/M830_Sabouraud-Dextrose-Agar-W_Chl-Slant.pdf",
+  "desc_html": "<p>Sabouraud Dextrose Chloramphenicol Agar recommended for cultivation of yeasts and moulds.</p><p>This medium was described originally by Sabouraud for the cultivation of fungi, particularly useful for the fungi associated with skin infections. The medium is often used with antibiotics such as Chloramphenicol for the isolation of pathogenic fungi from materials containing large numbers of fungi or bacteria.</p>"
+ },
+ {
+  "code": "M840",
+  "slug": "bhi-agar-slant-w-10-sheep-blood-chloramphenicol-and-gentamicin",
+  "group": "Agar plates",
+  "title": "BHI Agar w/ 10% Sheep Blood, Chloramphenicol and Gentamicin Slant",
+  "pack": "20 slants/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2026/04/M840_BHI-Agar-Slant-w_-Sheep-Blood-Chloramphenicol-and-Gentamicin-Slant.pdf",
+  "desc_html": "<p><strong>Brain Heart Infusion (BHI) Agar with 10% Sheep Blood, Chloramphenicol, and Gentamicin</strong> is a highly enriched medium recommended for the isolation and recovery of pathogenic fungi from clinical specimens that are heavily contaminated with bacteria and saprophytic fungi. The incorporation of antibiotics such as chloramphenicol and gentamicin effectively suppresses bacterial growth, while the enriched base with sheep blood supports the growth of fastidious fungal pathogens.</p>"
+ },
+ {
+  "code": "M900",
+  "slug": "m900-xylose-lysine-deoxycholate-agar",
+  "group": "Agar plates",
+  "title": "Xylose Lysine Deoxycholate Agar",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/08/M900_Xylose-Lysine-Deoxycholate-Agar.pdf",
+  "desc_html": "<p><strong>Xylose Lysine Deoxycholate (XLD) Agar</strong> is a selective and differential medium used for the isolation and detection of enteropathogenic bacteria, particularly <em>Salmonella</em> and <em>Shigella</em> species. A modification of the original formulation by Taylor enables the medium to comply with ISO standards.</p>"
+ },
+ {
+  "code": "M910",
+  "slug": "m910-hektoen-enteric-agar",
+  "group": "Agar plates",
+  "title": "Hektoen Enteric Agar",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/08/M910_Hektoen-Enteric-Agar.pdf",
+  "desc_html": "<p><strong>Hektoen Enteric (HE) Agar</strong> is a selective and differential medium used for the isolation and differentiation of enteric pathogens, particularly <em>Salmonella</em> and <em>Shigella</em> species, which are responsible for a wide range of serious gastrointestinal infections.</p><p>The medium is also suitable for the recovery of other Gram-negative members of the Enterobacteriaceae family. Its selective properties inhibit Gram-positive organisms, while its differential components allow clear distinction based on carbohydrate fermentation and hydrogen sulfide production.</p>"
+ },
+ {
+  "code": "M920",
+  "slug": "m920-thiosulfate-citrate-bile-salts-sucrose-agar",
+  "group": "Agar plates",
+  "title": "Thiosulfate Citrate Bile Salts-Sucrose Agar",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/08/M920_Thiosulfate-Citrate-Bile-Salts-Sucrose-Agar.pdf",
+  "desc_html": "<p><strong>Thiosulfate Citrate Bile Salts Sucrose (TCBS) Agar</strong> is a highly selective medium widely used for the isolation and cultivation of <em>Vibrio</em> species, including <em>Vibrio cholerae</em> and <em>Vibrio alginolyticus</em>, which are pathogenic to humans and associated with diseases such as cholera, cholera-like diarrhea, and foodborne infections.</p><p>Infections are often linked to the consumption of contaminated food, particularly raw or undercooked seafood, commonly associated with <em>Vibrio parahaemolyticus</em>. The selective nature of the medium inhibits the growth of most non-<em>Vibrio</em> organisms, allowing effective recovery from clinical and food samples such as stool and seafood.</p><p>Notably, <em>Vibrio hollisae</em> is one of the few <em>Vibrio</em> species that does not grow on TCBS Agar.</p>"
+ },
+ {
+  "code": "M930",
+  "slug": "m930-deoxycholate-citrate-agar",
+  "group": "Agar plates",
+  "title": "Deoxycholate Citrate Agar",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/08/M930_Deoxycholate-Citrate-Agar.pdf",
+  "desc_html": "<p><strong>Deoxycholate Citrate Agar (DCA)</strong> is a selective medium, modified from Leifson’s Desoxycholate Agar formulation, designed for the isolation and investigation of pathogenic enteric bacteria.</p><p>The medium is particularly effective for the recovery of <em>Salmonella</em> species and many <em>Shigella</em> species from clinical and environmental samples. Its selective properties inhibit Gram-positive organisms, while allowing the growth of Gram-negative enteric pathogens, facilitating their differentiation based on colony characteristics.</p>"
+ },
+ {
+  "code": "M1000",
+  "slug": "m1000-soyabean-casein-digest-agar",
+  "group": "Agar plates",
+  "title": "Soyabean Casein Digest Agar",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/08/M1000_Soyabean-Casein-Digest-Agar.pdf",
+  "desc_html": "<p><strong>Soyabean Casein Digest Agar (SCDA)</strong>, also known as Tryptic Soy Agar (TSA), is a general-purpose medium rich in nutrients, widely used in microbiological laboratories for the cultivation, isolation, and maintenance of both fastidious and non-fastidious microorganisms.</p>"
+ },
+ {
+  "code": "M1300",
+  "slug": "mannitol-salt-agar",
+  "group": "Agar plates",
+  "title": "Mannitol salt Agar",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/09/M1300_Mannitol-salt-Agar.pdf",
+  "desc_html": "<p><strong>Mannitol Salt Agar (MSA) (Chapman Medium)</strong> is a selective and differential medium formulated according to Chapman’s recommendations for the isolation of presumptive pathogenic <em>Staphylococcus</em> species, particularly <em>Staphylococcus aureus</em>.</p><p>The high concentration of sodium chloride in the medium inhibits most other bacteria, making it highly selective for staphylococci. The medium contains pancreatic digest of casein, peptic digest of animal tissue, and beef extract, which provide essential nutrients such as nitrogen, vitamins, minerals, and amino acids required for bacterial growth.</p>"
+ },
+ {
+  "code": "M1100",
+  "slug": "m1100-uti-chrome-agar",
+  "group": "Agar plates",
+  "title": "UTI Chrom Agar",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/08/M1100_UTI-Chrome-Agar.pdf",
+  "desc_html": "<p><strong>UTI Chromogenic Agar</strong> is a selective and differential medium specifically designed for the isolation, enumeration, and direct identification of urinary tract infection (UTI) pathogens from clinical urine samples.</p><p>The medium contains chromogenic substrates that react with specific bacterial enzymes, resulting in the formation of distinct colored colonies. This allows rapid and easy differentiation of common uropathogens such as <em>Escherichia coli</em>, <em>Klebsiella</em>, <em>Enterococcus</em>, <em>Proteus</em>, and other Gram-negative and Gram-positive bacteria.</p>"
+ },
+ {
+  "code": "M1110",
+  "slug": "mrsa-detection-chrome-agar",
+  "group": "Agar plates",
+  "title": "MRSA Detection chrom Agar",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/10/M1110_MRSA-Detection-Chrome-Agar.pdf",
+  "desc_html": "<p><strong>MRSA Chromogenic Agar</strong> is a selective and differential medium designed for the rapid isolation and presumptive identification of Methicillin-Resistant <em>Staphylococcus aureus</em> (MRSA) from clinical specimens.</p><p>The medium incorporates selective agents, including antibiotics, to inhibit the growth of non-resistant bacteria, while allowing the growth of MRSA strains. Chromogenic substrates are included, which react with specific enzymes produced by MRSA, resulting in the formation of distinctively colored colonies for easy identification.</p>"
+ },
+ {
+  "code": "M1120",
+  "slug": "m1120-vre-detection-chrome-agar",
+  "group": "Agar plates",
+  "title": "VRE Detection Chrom Agar",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/08/M1120_VRE-Detection-Chrome-Agar.pdf",
+  "desc_html": "<p><strong>VRE Chromogenic Agar</strong> is a selective and differential medium designed for the rapid isolation and presumptive identification of Vancomycin-Resistant <em>Enterococcus</em> (VRE) from clinical specimens.</p><p>The medium contains selective agents, including vancomycin, which inhibit the growth of vancomycin-sensitive organisms while allowing resistant <em>Enterococcus</em> species to grow. Chromogenic substrates react with specific bacterial enzymes, producing distinctively colored colonies that facilitate easy differentiation of VRE from other microorganisms.</p>"
+ },
+ {
+  "code": "M1130",
+  "slug": "cre-detection-chrome-agar",
+  "group": "Agar plates",
+  "title": "CRE Detection Chrom Agar",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/09/M1130_CRE-Detection-Chrome-Agar.pdf",
+  "desc_html": "<p><strong>CRE Chromogenic Agar</strong> is a selective and differential medium designed for the rapid isolation and presumptive identification of Carbapenem-Resistant Enterobacteriaceae (CRE) from clinical specimens.</p><p>The medium contains selective agents, including carbapenem antibiotics, which inhibit the growth of susceptible bacteria while allowing carbapenem-resistant organisms to grow. Chromogenic substrates are incorporated to react with specific bacterial enzymes, producing distinct colored colonies that facilitate easy differentiation of CRE from other microorganisms.</p>"
+ },
+ {
+  "code": "M1140",
+  "slug": "esbl-detection-chrome-agar-pdf",
+  "group": "Agar plates",
+  "title": "ESBL Detection Chrom Agar",
+  "pack": "20 plates/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/09/M1140_ESBL-Detection-Chrome-Agar.pdf",
+  "desc_html": "<p>ESBL Detection Chrom Agar is chromogenic screening medium for the selective isolation of ESBL producing organisms. It contains peptone mix which serves as the carbon and nitrogen sources, long chain amino acids, vitamins and other growth nutrients. Chromogenic mixture is used to differentiate the ESBL producing organisms on the basis of colour. ESBL producing E.coli grow as either pink or purple colonies.</p><p>ESBL producing members of the <strong>KESC</strong> group produce bluish green colonies; Proteus, Morganella and Providencia do not utilize any chromogen resulting in colourless to light brown colonies.</p>"
+ },
+ {
+  "code": "M1200",
+  "slug": "columbia-sheep-blood-agar-macconkey-agar-w-bile-salts-cv-and-nacl-bi-plates",
+  "group": "Bi-plates",
+  "title": "Columbia Sheep Blood Agar/MacConkey Agar w/ Bile Salts, CV and NaCl Bi-Plates",
+  "pack": "18 plates/pack",
+  "pdf": null,
+  "refs": [
+   "M200",
+   "M550"
+  ],
+  "desc_html": "<p>For more details: Refer Product Codes – M200 &amp; M550</p>"
+ },
+ {
+  "code": "M1210",
+  "slug": "columbia-sheep-blood-agar-chocolate-agar",
+  "group": "Bi-plates",
+  "title": "Columbia Sheep Blood Agar/Chocolate Agar Bi-Plates",
+  "pack": "18 plates/pack",
+  "pdf": null,
+  "refs": [
+   "M200",
+   "M300"
+  ],
+  "desc_html": "<p>For more details: Refer Product Codes – M200 &amp; M300</p>"
+ },
+ {
+  "code": "M1220",
+  "slug": "columbia-sheep-blood-agar-bi-plates",
+  "group": "Bi-plates",
+  "title": "Columbia Sheep Blood Agar Bi-Plates",
+  "pack": "18 plates/pack",
+  "pdf": null,
+  "refs": [
+   "M200"
+  ],
+  "desc_html": "<p>For more details: Refer Product Codes – M200</p>"
+ },
+ {
+  "code": "M1230",
+  "slug": "chocolate-agar-bi-plates",
+  "group": "Bi-plates",
+  "title": "Chocolate Agar Bi-Plates",
+  "pack": "18 plates/pack",
+  "pdf": null,
+  "refs": [
+   "M300"
+  ],
+  "desc_html": "<p>For more details: Refer Product Codes – M300</p>"
+ },
+ {
+  "code": "M1240",
+  "slug": "mrsa-vre-detection-chrom-agar-bi-plates",
+  "group": "Bi-plates",
+  "title": "MRSA/VRE Detection Chrom Agar Bi-Plates",
+  "pack": "18 plates/pack",
+  "pdf": null,
+  "refs": [
+   "M1110",
+   "M1120"
+  ],
+  "desc_html": "<p>For more details: Refer Product Codes – M1110 &amp; M1120</p>"
+ },
+ {
+  "code": "M1250",
+  "slug": "cre-esbl-detection-chrom-agar-bi-plates",
+  "group": "Bi-plates",
+  "title": "CRE/ESBL Detection Chrom Agar Bi-Plates",
+  "pack": "18 plates/pack",
+  "pdf": null,
+  "refs": [
+   "M1130",
+   "M1140"
+  ],
+  "desc_html": "<p>For more details: Refer Product Codes – M1130 &amp; M1140</p>"
+ },
+ {
+  "code": "M1260",
+  "slug": "xylose-lysine-deoxycholate-agar-xld-macconkey-agar-w-bile-salts-cv-and-nacl-bi-plates",
+  "group": "Bi-plates",
+  "title": "Xylose Lysine Deoxycholate Agar (XLD)/MacConkey Agar w/Bile Salts, CV and NaCl Bi-Plates",
+  "pack": "18 plates/pack",
+  "pdf": null,
+  "refs": [
+   "M900",
+   "M550"
+  ],
+  "desc_html": "<p>For more details: Refer Product Codes – M900 &amp; M550</p>"
+ },
+ {
+  "code": "M1500/M1510",
+  "slug": "brain-heart-infusion-broth-pdf",
+  "group": "Broths & liquid media",
+  "title": "Brain Heart Infusion Broth",
+  "pack": "20 ml x 10 pcs /2 ml x 50 tubes",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/09/M1500_Brain-Heart-Infusion-Broth.pdf",
+  "desc_html": "<p><strong>Brain Heart Infusion (BHI) Broth</strong> is a highly nutritive medium used for the cultivation of a wide variety of microorganisms, including fastidious and non-fastidious bacteria.</p><p>The formulation is rich and well-buffered, enabling the growth of a broad spectrum of microorganisms. Proteose peptone and brain heart infusion solids provide essential nutrients, including carbon, nitrogen, amino acids, vitamins, and growth factors. Dextrose (glucose) serves as an energy source, while disodium phosphate maintains buffering capacity. Sodium chloride helps maintain osmotic balance within the medium.</p>"
+ },
+ {
+  "code": "M1520/M1530",
+  "slug": "thioglycollate-broth",
+  "group": "Broths & liquid media",
+  "title": "Thioglycollate Broth",
+  "pack": "20 ml x 10 pcs /2 ml x 50 tubes",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/09/M1520_Thioglycollate-Broth.pdf",
+  "desc_html": "<p>Thioglycollate Medium is used for the sterility testing of certain biological products which are turbid or viscous. The medium is highly enriched and supports the growth of pathogenic bacteria. Tryptone serves as a source of nitrogen and carbon compounds, long chain amino acids and other essential nutrients. Yeast extract serve as source of essential nutrients to the contaminants, if present. Dextrose serves as the energy source. Sodium chloride maintains the osmotic equilibrium of the medium whereas L-cystine, an amino acid, also serves as source of essential growth factors.</p>"
+ },
+ {
+  "code": "M1540",
+  "slug": "tryptone-soya-broth-2",
+  "group": "Broths & liquid media",
+  "title": "Tryptone Soya Broth",
+  "pack": "20 ml x 10 pcs",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/09/M1540_Tryptone-Soya-Broth.pdf",
+  "desc_html": "<p><strong>Soyabean Casein Digest Medium</strong> is recommended by various pharmacopoeias as a sterility testing and as a microbial limit testing medium. This medium is a highly nutritious medium used for cultivation of a wide variety of organisms. Bacteremia is a serious and often life-threatening clinical condition. An important diagnostic tool for this condition is to analyze a blood specimen for the growth of bacteria on selected growth media. The combination of tryptone and soya peptone makes the medium nutritious by providing amino acids and long chain peptides for the growth of microorganisms. Dextrose (Glucose) and dipotassium hydrogen phosphate serve as the carbohydrate source and the buffer, respectively in the medium. Sodium chloride maintains the osmotic balance of the medium.</p>"
+ },
+ {
+  "code": "M1550",
+  "slug": "tryptone-soya-broth-tsb-for-stock-culture",
+  "group": "Broths & liquid media",
+  "title": "Tryptone Soya Broth (TSB) for stock culture",
+  "pack": "50 tubes / pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/09/M1550_Tryptone-Soya-Broth.pdf",
+  "desc_html": "<p><strong>Tryptone Soya Broth (TSB)</strong> is a nutrient-rich liquid medium widely used for the cultivation and maintenance of stock cultures of microorganisms. It supports the growth of a broad spectrum of bacteria, including fastidious and non-fastidious organisms, making it ideal for routine laboratory use and long-term preservation of cultures.</p>"
+ },
+ {
+  "code": "M1570",
+  "slug": "selenite-f-broth-2",
+  "group": "Broths & liquid media",
+  "title": "Selenite F Broth",
+  "pack": "10 ml x 20 pcs",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/09/M1570_Selenite-F-Broth.pdf",
+  "desc_html": "<p><strong>Selenite-F Broth</strong> was devised by Leifson, who demonstrated that selenite was inhibitory for coliforms and certain other microbial species, such as fecal streptococci, present in fecal specimens. Selenite Broth is useful for detecting Salmonella in the non-acute stages of illness and beneficial in the recovery of pathogens are present in a very small number in the intestinal flora. Selenite Broth is useful for detecting Salmonella in the non-acute stages of illness.</p><p><strong>F</strong> in <strong>Selenite F Broth</strong> is <strong>Faeces</strong>, because it is mostly used for the isolation of <em>Salmonella</em> and <em>Shigella</em> from faecal specimens.</p>"
+ },
+ {
+  "code": "M1580",
+  "slug": "peptone-water",
+  "group": "Broths & liquid media",
+  "title": "Peptone water",
+  "pack": "20 ml x 10 pcs",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2026/04/M1580_Peptone-Water.pdf",
+  "desc_html": "<p>Peptone Water can be utilized as a base for carbohydrate fermentation studies with the addition of sugar and indicators such as bromocresol purple, phenol red or bromothymol blue. Peptone Water is also suitable as a substrate in the study of indole production. Peptone used in Peptone Water is rich in tryptophan content. Presence of indole can be demonstrated using Kovacs reagent. Peptone Water is recommended for studying the ability of an organism to ferment a specific carbohydrate which aid in differentiation of genera and species. Peptone provides nitrogenous and carbonaceous compounds, long chain amino acids, vitamins provides essential nutrients. Sodium chloride maintains the osmotic balance of the medium.</p>"
+ },
+ {
+  "code": "M2000",
+  "slug": "water-testing-by-mpn-method",
+  "group": "Broths & liquid media",
+  "title": "Water culture Testing kit (MPN Method)",
+  "pack": "1 kit",
+  "pdf": null,
+  "desc_html": "<p>A Most Probable Number (MPN) water testing kit is a statistical method for estimating the bacterial count in a water sample, particularly useful for detecting coliforms and E. coli in water.</p><p>The most probable number technique is a broth culture-based technique that involves replicated dilution of samples in suitable test media. It is a statistical method used to estimate the viable numbers of bacteria in a sample by inoculating broth in 10-fold dilutions, and is based on the principle of extinction dilution. Due to the convenience of the MPN method, it is frequently applicable in water analysis and quality testing and assurance of water and liquid products.</p>"
+ },
+ {
+  "code": "M5000",
+  "slug": "blood-culture-bottle-adult",
+  "group": "Broths & liquid media",
+  "title": "Blood culture Bottle Adult",
+  "pack": "25 Bottles",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2026/04/M5000_Blood-culture-Bottle-Adult.pdf",
+  "desc_html": "<p>A qualitative test for detection of microorganisms in blood and Body fluids.</p><p><strong>Soyabean Casein Digest Medium</strong> is recommended by various pharmacopoeias as a sterility testing and as a microbial limit testing medium. This medium is a highly nutritious medium used for cultivation of a wide variety of organisms. Bacteremia is a serious and often life-threatening clinical condition. An important diagnostic tool for this condition is to analyze a blood specimen for the growth of bacteria on selected growth media. The combination of tryptone and soya peptone makes the medium nutritious by providing amino acids and long chain peptides for the growth of microorganisms. Dextrose (Glucose) and dipotassium hydrogen phosphate serve as the carbohydrate source and the buffer, respectively in the medium. Sodium chloride maintains the osmotic balance of the medium.</p>"
+ },
+ {
+  "code": "M5001",
+  "slug": "blood-culture-bottle-paediatric",
+  "group": "Broths & liquid media",
+  "title": "Blood culture Bottle Paediatric",
+  "pack": "25 Bottles",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2026/04/M5001_Blood-culture-Bottle-Pead.pdf",
+  "desc_html": "<p>A qualitative test for detection of microorganisms in blood and Body fluids.</p><p><strong>Soyabean Casein Digest Medium</strong> is recommended by various pharmacopoeias as a sterility testing and as a microbial limit testing medium. This medium is a highly nutritious medium used for cultivation of a wide variety of organisms. Bacteremia is a serious and often life-threatening clinical condition. An important diagnostic tool for this condition is to analyze a blood specimen for the growth of bacteria on selected growth media. The combination of tryptone and soya peptone makes the medium nutritious by providing amino acids and long chain peptides for the growth of microorganisms. Dextrose (Glucose) and dipotassium hydrogen phosphate serve as the carbohydrate source and the buffer, respectively in the medium. Sodium chloride maintains the osmotic balance of the medium.</p>"
+ },
+ {
+  "code": "M1610",
+  "slug": "peptone-water-for-indole",
+  "group": "Tubed media",
+  "title": "Peptone Water for Indole",
+  "pack": "50 pcs/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/09/M1610_Peptone-Water-for-Indole.pdf",
+  "desc_html": "<p>Peptone Water is recommended for detection of indole production by coliforms, which is a key feature in differentiation of bacteria. This test demonstrates the ability of certain bacteria to decompose the amino acid tryptophan to indole which accumulates in the medium.</p>"
+ },
+ {
+  "code": "M1620",
+  "slug": "motility-indole-ornithine-medium-mio",
+  "group": "Tubed media",
+  "title": "Motility Indole Ornithine Medium (MIO)",
+  "pack": "50 pcs/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/09/M1620_Motility-Indole-Ornithine-Medium-MIO.pdf",
+  "desc_html": "<p>Motility, indole production and ornithine decarboxylation are routine biochemical tests employed during identification of Enterobacteriaceae. Indole test is carried out to determine the ability of an organism to split indole from tryptophan by the tryptophanase enzyme. On reaction with Kovacs reagent, indole combines with the colour in the alcohol layer, which is visualized as a red ring (in the alcohol layer). If the test organisms possess the specific decarboxylase enzyme, then ornithine is decarboxylated to putrescine, an amine, resulting in a subsequent rise in the pH of the medium towards alkalinity. This causes the pH indicator bromocresol purple to change from purple to yellow colour. MIO (Motility Indole Ornithine Medium) is used for identification of Enterobacteriaceae on the basis of motility, indole production and ornithine decarboxylation in a single tube.</p>"
+ },
+ {
+  "code": "M1630",
+  "slug": "urea-agar",
+  "group": "Tubed media",
+  "title": "Urea Agar",
+  "pack": "50 pcs/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/09/M1630_Urea-Agar.pdf",
+  "desc_html": "<p>Urea Agar is used to detect urease production. Urea Agar described by Christensen detected urease activity by all rapidly urease-positive Proteus organisms and also by other members of Enterobacteriaceae that exhibited a delayed urease reaction.</p>"
+ },
+ {
+  "code": "M1640",
+  "slug": "simmons-citrate-agar",
+  "group": "Tubed media",
+  "title": "Simmons Citrate Agar",
+  "pack": "50 pcs/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/09/M1640_Simmons-Citrate-Agar.pdf",
+  "desc_html": "<p>Simmons Citrate Agar contains ammonium dihydrogen phosphate, which supplies the only source of nitrogen, and sodium citrate, which serves as the sole source of carbon. Organisms capable of utilizing ammonium dihydrogen phosphate and citrate will grow unrestricted on this medium. Bromothymol blue acts as a pH indicator, causing the medium to change from green (neutral) to blue (alkaline) with increasing pH. Citrate utilization produces an alkaline carbonate, resulting in a deep blue color change within the agar. The medium will remain green if organisms are not able to metabolize sodium citrate.</p>"
+ },
+ {
+  "code": "M1650",
+  "slug": "mannitol-motility-test-medium",
+  "group": "Tubed media",
+  "title": "Mannitol Motility Test Medium",
+  "pack": "50 pcs/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/09/M1650_Mannitol-Motility-Test-Medium.pdf",
+  "desc_html": "<p>Mannitol Motility Test Medium is recommended for determining motility and mannitol fermentation activity of microorganisms.</p><p>The highly nutritious peptic digest of animal tissue supports luxuriant growth of fastidious bacteria like Staphylococci. Semisolid nature of the medium due to 0.3% agar helps to detect motility. Motile bacteria produce diffused growth throughout the medium while non-motile bacteria grow only along the line of inoculation. Fermentation of mannitol produces acidity in the medium. Phenol red is the pH indicator, which detects acidity by exhibiting a visible colour change from red to yellow.</p>"
+ },
+ {
+  "code": "M1660",
+  "slug": "bile-esculin-agar",
+  "group": "Tubed media",
+  "title": "Bile Esculin Agar",
+  "pack": "50 pcs/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/09/M1660_Bile-Esculin-Agar.pdf",
+  "desc_html": "<p>Bile Esculin Agar (BEA) is recommended for use as a differential medium in the isolation and presumptive identification of enterococci/group D streptococci.</p>"
+ },
+ {
+  "code": "M1670",
+  "slug": "triple-sugar-iron-tsi",
+  "group": "Tubed media",
+  "title": "Triple Sugar Iron (TSI)",
+  "pack": "50 pcs/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/09/M1670_Triple-Sugar-Iron-TSI.pdf",
+  "desc_html": "<p>Triple Sugar Iron (TSI) Agar is recommended for use in the differentiation of Enterobacteriaceae by their ability to ferment glucose, lactose, and sucrose, and their ability to produce hydrogen sulfide.</p>"
+ },
+ {
+  "code": "M1680",
+  "slug": "phenylalanine-agar",
+  "group": "Tubed media",
+  "title": "Phenylalanine Agar",
+  "pack": "50 pcs/pack",
+  "pdf": "https://microbesmedia.com/wp-content/uploads/2025/09/M1680_Phenylalanine-Agar.pdf",
+  "desc_html": "<p>Recommended for the differentiation of Proteus and Providencia group of organisms from other members of Enterobacteriaceae on the basis of their ability to form phenyl pyruvic acid from phenylalanine.</p>"
+ }
+]
