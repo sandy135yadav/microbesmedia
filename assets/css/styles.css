@@ -647,3 +647,4 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 @media (min-width: 640px) { .cta-panel__form { padding: var(--sp-6); } }
 .cta-panel__form h3 { color: var(--ink); font-size: var(--fs-lg); }
 .cta-panel .cta-panel__form p.form__status { color: var(--brand-strong); }
+.hero__slide .hero__photo--product { background: #fff; aspect-ratio: 4 / 3; }
